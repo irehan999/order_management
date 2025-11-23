@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062439005686",
+    "project_id": "order-management-62d49",
+    "storage_bucket": "order-management-62d49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062439005686:android:02217c1fd56bc1669d2bd7",
+        "android_client_info": {
+          "package_name": "com.example.order_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeYprO0zt24dSmPD8RnQVmwCR8sIxr1Fo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
